@@ -12,7 +12,14 @@ out/
 build/
 .vercel/
 
+coverage/
+
 # Logs and OS files
 *.log
 .DS_Store
 Thumbs.db
+
+# Keys and TypeScript build files
+*.pem
+*.tsbuildinfo
+next-env.d.ts
